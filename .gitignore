@@ -1,0 +1,205 @@
+# ========================================
+# Mental Health Support Chatbot
+# .gitignore File
+# ========================================
+# This file excludes sensitive data, logs, authentication files,
+# and platform-specific cache from version control.
+# 
+# Platforms supported:
+# - CLI (Command Line Interface)
+# - Discord Bot
+# - WhatsApp Bot (via whatsapp-web.js)
+# ========================================
+
+# Logs
+logs/*.log
+logs/*.txt
+logs/conversation.log
+logs/error.log
+logs/combined.log
+logs/mental-health-*.log
+# Keep the logs README for documentation
+!logs/README.md
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+.env.test
+.env.local
+.env.production
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+dist
+
+# Gatsby files
+.cache/
+public
+
+# Vuepress build output
+.vuepress/dist
+
+# Serverless directories
+.serverless/
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
+
+# TernJS port file
+.tern-port
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Test artifacts
+test-results/
+playwright-report/
+test-results.xml
+
+# Build artifacts
+build/
+dist/
+out/
+
+# Temporary files
+tmp/
+temp/
+
+# Mental Health Chatbot Specific
+
+# WhatsApp Web.js authentication data
+.wwebjs_auth/
+.wwebjs_cache/
+.wwebjs_*
+
+# Discord bot data
+discord_sessions/
+discord_cache/
+
+# Bot session data
+sessions/
+session.json
+
+# User conversation data (if stored locally)
+conversations/
+user_data/
+
+# Bot configuration secrets
+bot_config.json
+secrets.json
+config.json
+
+# Generated media files
+media/
+uploads/
+downloads/
+attachments/
+
+# Database files (if using local DB)
+*.db
+*.sqlite
+*.sqlite3
+database/
+
+# Backup files
+backup/
+backups/
+*.backup
+*.bak
+
+# Log files specific to the bot
+bot.log
+error.log
+debug.log
+combined.log
+mental-health-*.log
+
+# Package lock files (choose one based on your preference)
+# Uncomment if using yarn instead of npm
+# package-lock.json
+
+# Crisis intervention logs (sensitive data)
+crisis_logs/
+emergency_contacts.json
+crisis_reports/
+
+# Analytics and metrics data
+analytics/
+metrics/
+stats.json
+usage_data/
+
+# Development artifacts
+.cache/
+.temp/
+.development/
+
+# Platform-specific authentication
+# Discord tokens, WhatsApp sessions, etc. should go in .env
+.discord_token
+.whatsapp_session
+.bot_credentials

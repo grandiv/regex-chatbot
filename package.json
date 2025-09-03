@@ -1,0 +1,38 @@
+{
+  "name": "regex-chatbot",
+  "version": "1.0.0",
+  "description": "A rule-based chatbot with regex pattern matching and pronoun reflection for mental health support",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "cli": "node src/cli.js",
+    "discord": "node src/discord-bot.js",
+    "whatsapp": "node src/whatsapp-bot.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": [
+    "chatbot",
+    "regex",
+    "discord",
+    "mental-health",
+    "nlp"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.33.1",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
